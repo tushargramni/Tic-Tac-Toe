@@ -15,7 +15,7 @@
   background-color: transparent;
 }
 .con-1::after {
-  background: conic-gradient(red, rebeccapurple, blue, orange, green, yellow);
+background: radial-gradient(red,yellow,orange,red, yellow,orange,red);
   content: "";
   height: 350px;
   width: 350px;
@@ -38,7 +38,8 @@
   /* opacity: 0.5; */
   background: transparent;
   clip-path: circle(80% at 0% 0%);
-  background: conic-gradient(red, rebeccapurple, blue, orange, green, yellow);
+  /* background:; */
+  background: radial-gradient(red,yellow,orange,red, yellow,orange,red);
 }
 b {
   width: fit-content;

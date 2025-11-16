@@ -10,15 +10,18 @@ let player2 = 0;
 let n1 = document.getElementById("input-1");
 let n2 = document.getElementById("input-2");
 
-s.onclick = function () {
-  if (g.style.display == "none") {
-    if (n1.value === null || n2.value === "") {
-      alert("Enter player name");
-    } else g.style.display = "grid";
-  } else {
-    g.style.display == "none";
-  }
-};
+s.addEventListener(
+  (click,
+  () => {
+    if (g.style.display == "none") {
+      if (n1.value === null || n2.value === "") {
+        alert("Enter player name");
+      } else g.style.display = "grid";
+    } else {
+      g.style.display == "none";
+    }
+  })
+);
 
 function sort_num(arr) {
   let myArr = String(arr)
